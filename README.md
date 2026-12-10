@@ -1,10 +1,14 @@
-<a href="https://alanyu.here/"><img src="assets/timeline.svg" width="100%" alt="Project timeline, oldest to newest: Luna, long-running personal agent, 2026.06 – 2026.09; Echo, iOS AI companion, 2026.10 – Present; Hold’em, serverless P2P poker, 2026.11; Podcast Tutor, distributed agent system, 2026.11 – Present; next: [Your Company], January 2027 internship"></a>
-
-### Software Engineer · AI Systems
+<a href="https://alanyu.here/"><img src="assets/desk.webp" width="100%" alt="Alan Yu, Software Engineer · AI Systems. A close-up of the 3D desk from alanyu.here: a little Claude crab types code onto the monitor and clicks the mouse while the coffee steams. Opens alanyu.here"></a>
 
 I build long-running AI agents: the software around the model, not the model itself.
 
 I enjoy building things from scratch. Give me a new feature your team needs, and I’ll make it real end to end.
+
+<!-- timeline: written by tools/timeline.mjs -->
+
+<a href="https://alanyu.here/#demo-luna"><img src="assets/timeline-luna.svg" width="19.99%" alt="Luna, long-running personal agent, 2026.06 – 2026.09. Play the Luna demo video (1:11)"></a><a href="https://alanyu.here/#demo-echo"><img src="assets/timeline-echo.svg" width="19.99%" alt="Echo, iOS AI companion, 2026.10 – Present. Play the Echo demo video (0:33)"></a><a href="https://alanyu.here/#demo-holdem"><img src="assets/timeline-holdem.svg" width="19.99%" alt="Hold’em, serverless P2P poker, 2026.11. Play the Hold’em demo video (0:38)"></a><a href="https://alanyu.here/#demo-podcast-tutor"><img src="assets/timeline-podcast-tutor.svg" width="19.99%" alt="Podcast Tutor, distributed agent system, 2026.11 – Present. Play the Podcast Tutor demo video (0:39)"></a><a href="https://alanyu.here/#resume"><img src="assets/timeline-next.svg" width="19.99%" alt="Next: [Your Company], January 2027 internship. Quick résumé"></a>
+
+<!-- /timeline -->
 
 | Looking for | Location | Education | Languages |
 | :-- | :-- | :-- | :-- |
